@@ -1,0 +1,10 @@
+export const metadata = { title: "xP Learning Labs", description: "7‑day challenges" };
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body className="min-h-screen bg-gray-50 text-gray-900">
+        <main className="mx-auto max-w-3xl p-6">{children}</main>
+      </body>
+    </html>
+  );
+}
